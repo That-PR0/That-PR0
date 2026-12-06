@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="132" viewBox="0 0 760 132">
+  <defs>
+    <mask id="reveal">
+      <rect x="0" y="0" width="0" height="132" fill="#fff">
+        <animate attributeName="width" from="0" to="760" dur="4.2s" fill="freeze"/>
+      </rect>
+    </mask>
+  </defs>
+  <g mask="url(#reveal)" fill="#cdd6f4" font-family="Segoe UI, Arial, sans-serif">
+    <text x="8" y="31" font-size="27" font-weight="700">Hey, I'm That-PR0.</text>
+    <text x="8" y="72" font-size="19">I enjoy exploring technology, experimenting with code, and turning ideas into</text>
+    <text x="8" y="98" font-size="19">useful projects. I'm always learning, building, and looking for something</text>
+    <text x="8" y="124" font-size="19">interesting to create.</text>
+  </g>
+  <rect x="8" y="8" width="3" height="23" rx="1" fill="#cba6f7">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
