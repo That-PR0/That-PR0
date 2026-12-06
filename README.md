@@ -14,7 +14,7 @@
 <tr>
 <td width="62%" valign="middle">
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-cba6f7?style=flat-square&labelColor=313244" />
+## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-about.svg" width="430" alt="01 About me" />
 
 ### Hey, I'm That-PR0.
 
@@ -41,7 +41,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 ---
 
-## <img src="https://img.shields.io/badge/02-TECH%20STACK-89b4fa?style=flat-square&labelColor=313244" />
+## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-stack.svg" width="430" alt="02 Tech stack" />
 
 <div align="center">
 
@@ -66,7 +66,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 ---
 
-## <img src="https://img.shields.io/badge/03-SELECTED%20PROJECT-cba6f7?style=flat-square&labelColor=313244" />
+## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-projects.svg" width="430" alt="03 Selected project" />
 
 <table>
 <tr>
@@ -97,7 +97,7 @@ A small helper that generates the account configuration for SKlauncher, with a c
 
 ---
 
-## <img src="https://img.shields.io/badge/04-GITHUB%20INSIGHTS-94e2d5?style=flat-square&labelColor=313244" />
+## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-insights.svg" width="430" alt="04 GitHub insights" />
 
 <div align="center">
 
