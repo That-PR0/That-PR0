@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:45475a,100:cba6f7&height=190&section=header&text=That-PR0&fontSize=58&fontColor=cdd6f4&fontAlignY=38&desc=Developer%20%7C%20Gamer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:cba6f7&height=190&section=header&text=That-PR0&fontSize=58&fontColor=cdd6f4&fontAlignY=38&desc=Developer%20%7C%20Gamer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=560&lines=Welcome+to+my+corner+of+GitHub+%F0%9F%91%8B;Building+cool+things+with+code;Learning%2C+experimenting%2C+and+creating." alt="Typing SVG" />
 
@@ -30,8 +30,6 @@
 
 **“Keep building. Keep learning.”**
 
-<sub>💜 Catppuccin Mocha enthusiast</sub>
-
 </div>
 
 ## ⚡ Tech & Tools
@@ -59,13 +57,9 @@
 
 </div>
 
-## 🐍 Contribution snake
-
 <div align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/That-PR0/That-PR0/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-
-<sub>Automatically refreshed by GitHub Actions</sub>
 
 </div>
 
@@ -75,8 +69,6 @@
 
 ### 💜 Thanks for stopping by!
 
-<sub>Designed with Catppuccin Mocha · Built with curiosity</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:45475a,100:cba6f7&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:cba6f7&height=100&section=footer" />
 
 </div>
