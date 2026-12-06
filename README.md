@@ -73,7 +73,6 @@ theme: Catppuccin Mocha 💜
 
 ### 💜 Thanks for stopping by!
 
-<sub>Designed with Catppuccin Mocha · Built with curiosity</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:45475a,100:cba6f7&height=100&section=footer" />
 
