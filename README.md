@@ -16,7 +16,7 @@
 
 ## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-about.svg" width="430" alt="01 About me" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&size=19&duration=1800&pause=450&color=CDD6F4&left=true&vCenter=true&multiline=true&repeat=true&width=700&height=125&lines=Hey%2C+I%27m+That-PR0.%3BI+enjoy+exploring+technology%2C+experimenting+with+code%2C+and+turning+ideas+into+useful+projects.%3BI%27m+always+learning%2C+building%2C+and+looking+for+something+interesting+to+create." width="100%" alt="Hey, I'm That-PR0. I enjoy exploring technology, experimenting with code, and turning ideas into useful projects. I'm always learning, building, and looking for something interesting to create." />
+<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/about-animated.svg" width="100%" alt="Hey, I'm That-PR0. I enjoy exploring technology, experimenting with code, and turning ideas into useful projects. I'm always learning, building, and looking for something interesting to create." />
 
 <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/interests.svg" width="100%" alt="Interests: Development, Gaming, Technology" />
 
