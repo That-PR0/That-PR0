@@ -64,55 +64,6 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 ---
 
-## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-projects.svg" width="430" alt="03 Projects" />
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-<a href="https://github.com/That-PR0/Sklauncher-Offline-Account-Creator">
-<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/project-sklauncher.svg" width="100%" alt="Sklauncher Offline Account Creator project card" />
-</a>
-
-**Sklauncher Offline Account Creator**
-
-A small helper that generates the account configuration for SKlauncher, with a companion web version.
-
-<a href="https://that-pr0.github.io/Sklauncher-Offline-Account-Creator/"><img src="https://img.shields.io/badge/OPEN%20WEB%20VERSION-313244?style=for-the-badge&logo=googlechrome&logoColor=94e2d5" /></a>
-<a href="https://github.com/That-PR0/Sklauncher-Offline-Account-Creator"><img src="https://img.shields.io/badge/SOURCE%20CODE-313244?style=for-the-badge&logo=github&logoColor=cba6f7" /></a>
-
-<sub><img src="https://img.shields.io/badge/STATUS-SUPERSEDED%20BY%20UPSTREAM-45475a?style=flat-square&labelColor=313244&color=fab387" /> The launcher restored this capability in a later release, so the helper is no longer necessary.</sub>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/That-PR0?tab=repositories"><img src="https://img.shields.io/badge/DISCOVER%20ALL%20REPOSITORIES-313244?style=for-the-badge&logo=github&logoColor=cba6f7" /></a>
-
-</div>
-
----
-
-## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-insights.svg" width="430" alt="04 GitHub insights" />
-
-<div align="center">
-
-<a href="https://github.com/That-PR0?tab=repositories">
-<img width="100%" src="https://ghchart.rshah.org/89b4fa/That-PR0" alt="That-PR0 GitHub contribution chart" />
-</a>
-
-<br/>
-
-<a href="https://github.com/That-PR0?tab=overview">
-<img src="https://img.shields.io/badge/VIEW%20FULL%20GITHUB%20ACTIVITY-313244?style=for-the-badge&logo=github&logoColor=cdd6f4" alt="View full GitHub activity" />
-</a>
-
-</div>
-
----
-
 <div align="center">
 
 ### <img src="https://img.shields.io/badge/THANKS%20FOR%20VISITING-313244?style=for-the-badge&labelColor=1e1e2e&color=cba6f7" />
