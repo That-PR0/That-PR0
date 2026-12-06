@@ -31,7 +31,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 **That-PR0**
 <br/>
-<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/open-to-exploring.svg" width="190" alt="Open to exploring" />
+<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/open-to-exploring-clean.svg" width="190" alt="Open to exploring" />
 
 </td>
 </tr>
