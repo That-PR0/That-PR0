@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://github.com/That-PR0">
-  <img src="./assets/profile.svg" width="100%" alt="That-PR0 developer profile in a Catppuccin Mocha design" />
+  <img src="./assets/profile.svg?v=87a1694" width="100%" alt="That-PR0 developer profile in a Catppuccin Mocha design" />
 </a>
 
 <br/>
