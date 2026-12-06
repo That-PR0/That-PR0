@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="132" viewBox="0 0 760 132">
   <defs>
-    <mask id="reveal">
-      <rect x="0" y="0" width="0" height="132" fill="#fff">
-        <animate attributeName="width" from="0" to="760" dur="4.2s" fill="freeze"/>
-      </rect>
-    </mask>
+    <mask id="line1"><rect x="0" y="0" width="0" height="132" fill="#fff"><animate attributeName="width" values="0;18;36;54;72;90;108;126;144;162;180;198;216;234;252;270" keyTimes="0;0.067;0.133;0.2;0.267;0.333;0.4;0.467;0.533;0.6;0.667;0.733;0.8;0.867;0.933;1" dur="0.32s" fill="freeze"/></rect></mask>
+    <mask id="line2"><rect x="0" y="0" width="0" height="132" fill="#fff"><animate attributeName="width" values="0;25;50;75;100;125;150;175;200;225;250;275;300;325;350;375;400;425;450;475;500;525;550;575;600;625;650;675;700" keyTimes="0;0.036;0.071;0.107;0.143;0.179;0.214;0.25;0.286;0.321;0.357;0.393;0.429;0.464;0.5;0.536;0.571;0.607;0.643;0.679;0.714;0.75;0.786;0.821;0.857;0.893;0.929;0.964;1" dur="0.48s" begin="0.32s" fill="freeze"/></rect></mask>
+    <mask id="line3"><rect x="0" y="0" width="0" height="132" fill="#fff"><animate attributeName="width" values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;360;384;408;432;456;480;504;528;552;576;600;624;648" keyTimes="0;0.04;0.08;0.12;0.16;0.2;0.24;0.28;0.32;0.36;0.4;0.44;0.48;0.52;0.56;0.6;0.64;0.68;0.72;0.76;0.8;0.84;0.88;0.92;0.96;0.98;0.99;1" dur="0.44s" begin="0.80s" fill="freeze"/></rect></mask>
+    <mask id="line4"><rect x="0" y="0" width="0" height="132" fill="#fff"><animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216" keyTimes="0;0.056;0.111;0.167;0.222;0.278;0.333;0.389;0.444;0.5;0.556;0.611;0.667;0.722;0.778;0.833;0.889;0.944;1" dur="0.30s" begin="1.24s" fill="freeze"/></rect>
   </defs>
-  <g mask="url(#reveal)" fill="#cdd6f4" font-family="Segoe UI, Arial, sans-serif">
-    <text x="8" y="31" font-size="27" font-weight="700">Hey, I'm That-PR0.</text>
-    <text x="8" y="72" font-size="19">I enjoy exploring technology, experimenting with code, and turning ideas into</text>
-    <text x="8" y="98" font-size="19">useful projects. I'm always learning, building, and looking for something</text>
-    <text x="8" y="124" font-size="19">interesting to create.</text>
+  <g fill="#cdd6f4" font-family="Segoe UI, Arial, sans-serif">
+    <text x="8" y="31" font-size="27" font-weight="700" mask="url(#line1)">Hey, I'm That-PR0.</text>
+    <text x="8" y="72" font-size="19" mask="url(#line2)">I enjoy exploring technology, experimenting with code, and turning ideas into</text>
+    <text x="8" y="98" font-size="19" mask="url(#line3)">useful projects. I'm always learning, building, and looking for something</text>
+    <text x="8" y="124" font-size="19" mask="url(#line4)">interesting to create.</text>
   </g>
   <rect x="8" y="8" width="3" height="23" rx="1" fill="#cba6f7">
-    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.45s" repeatCount="indefinite"/>
   </rect>
 </svg>
