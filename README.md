@@ -47,9 +47,9 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 **LANGUAGES**
 
-<img src="https://img.shields.io/badge/HTML-ea999c?style=for-the-badge&logo=html5&logoColor=1e1e2e" />
+<img src="https://img.shields.io/badge/HTML-f5c2e7?style=for-the-badge&logo=html5&logoColor=1e1e2e" />
 <img src="https://img.shields.io/badge/CSS-89b4fa?style=for-the-badge&logo=css3&logoColor=1e1e2e" />
-<img src="https://img.shields.io/badge/JavaScript-f9e2af?style=for-the-badge&logo=javascript&logoColor=1e1e2e" />
+<img src="https://img.shields.io/badge/JavaScript-fab387?style=for-the-badge&logo=javascript&logoColor=1e1e2e" />
 <img src="https://img.shields.io/badge/Python-a6e3a1?style=for-the-badge&logo=python&logoColor=1e1e2e" />
 <img src="https://img.shields.io/badge/Lua-cba6f7?style=for-the-badge&logo=lua&logoColor=1e1e2e" />
 
@@ -60,7 +60,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 <img src="https://img.shields.io/badge/Git-fab387?style=for-the-badge&logo=git&logoColor=1e1e2e" />
 <img src="https://img.shields.io/badge/GitHub-cdd6f4?style=for-the-badge&logo=github&logoColor=1e1e2e" />
 <img src="https://img.shields.io/badge/VS%20Code-74c7ec?style=for-the-badge&logo=visualstudiocode&logoColor=1e1e2e" />
-<img src="https://img.shields.io/badge/Roblox%20Studio-f38ba8?style=for-the-badge&logo=roblox&logoColor=1e1e2e" />
+<img src="https://img.shields.io/badge/Roblox%20Studio-89b4fa?style=for-the-badge&logo=roblox&logoColor=1e1e2e" />
 
 </div>
 
@@ -110,7 +110,7 @@ A small helper that generates the account configuration for SKlauncher, with a c
 
 <br/><br/>
 
-<img width="82%" src="https://streak-stats.demolab.com?user=That-PR0&hide_border=true&background=1e1e2e&ring=cba6f7&fire=fab387&currStreakLabel=cba6f7&sideLabels=a6adc8&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=7f849c&stroke=45475a" alt="GitHub contribution streak" />
+<img width="82%" src="https://streak-stats.demolab.com?user=That-PR0&hide_border=true&background=1e1e2e&ring=cba6f7&fire=fab387&currStreakLabel=cba6f7&sideLabels=a6adc8&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=a6adc8&stroke=45475a" alt="GitHub contribution streak" />
 
 <br/><br/>
 
