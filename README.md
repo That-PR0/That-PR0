@@ -20,7 +20,7 @@
 
 I enjoy exploring technology, experimenting with code, and turning ideas into useful projects. I'm always learning, building, and looking for something interesting to create.
 
-<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/interests.svg" width="100%" alt="Interests: Development, Gaming, Technology" />
+<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/interests-v2.svg" width="100%" alt="Interests: Development, Gaming, Technology" />
 
 </td>
 <td width="38%" align="center" valign="middle">
