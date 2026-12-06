@@ -22,17 +22,17 @@
 
 ## 💜 About me
 
-```yaml
-username: That-PR0
-currently: Learning and building
-interests:
-  - Software development
-  - Gaming
-  - Technology
-  - Exploring new tools
-motto: "Keep building. Keep learning."
-theme: Catppuccin Mocha 💜
-```
+<div align="center">
+
+| <sub>👤 **USERNAME**</sub> | <sub>🚀 **CURRENTLY**</sub> | <sub>🎯 **INTERESTS**</sub> |
+|:---:|:---:|:---:|
+| **That-PR0** | Learning & building | Development · Gaming · Tech |
+
+**“Keep building. Keep learning.”**
+
+<sub>💜 Catppuccin Mocha enthusiast</sub>
+
+</div>
 
 ## ⚡ Tech & Tools
 
@@ -65,6 +65,8 @@ theme: Catppuccin Mocha 💜
 
 <img width="100%" src="https://raw.githubusercontent.com/That-PR0/That-PR0/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 
+<sub>Automatically refreshed by GitHub Actions</sub>
+
 </div>
 
 ---
@@ -73,6 +75,7 @@ theme: Catppuccin Mocha 💜
 
 ### 💜 Thanks for stopping by!
 
+<sub>Designed with Catppuccin Mocha · Built with curiosity</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:45475a,100:cba6f7&height=100&section=footer" />
 
