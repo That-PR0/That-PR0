@@ -31,7 +31,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 **That-PR0**
 <br/>
-<sub><img src="https://img.shields.io/badge/OPEN%20TO%20EXPLORING-1e1e2e?style=flat-square&labelColor=313244&color=a6e3a1" /></sub>
+<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/open-to-exploring.svg" width="190" alt="Open to exploring" />
 
 </td>
 </tr>
