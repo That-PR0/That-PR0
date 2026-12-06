@@ -66,7 +66,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 ---
 
-## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-projects.svg" width="430" alt="03 Selected project" />
+## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-projects.svg" width="430" alt="03 Projects" />
 
 <table>
 <tr>
@@ -101,20 +101,15 @@ A small helper that generates the account configuration for SKlauncher, with a c
 
 <div align="center">
 
-<a href="https://github.com/That-PR0">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=That-PR0&show_icons=true&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=45475a&rank_icon=github" alt="GitHub profile statistics" />
-</a>
-<a href="https://github.com/That-PR0">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=That-PR0&layout=compact&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&border_color=45475a" alt="Most used programming languages" />
+<a href="https://github.com/That-PR0?tab=repositories">
+<img width="100%" src="https://ghchart.rshah.org/89b4fa/That-PR0" alt="That-PR0 GitHub contribution chart" />
 </a>
 
-<br/><br/>
+<br/>
 
-<img width="82%" src="https://streak-stats.demolab.com?user=That-PR0&hide_border=true&background=1e1e2e&ring=cba6f7&fire=fab387&currStreakLabel=cba6f7&sideLabels=a6adc8&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=a6adc8&stroke=45475a" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=That-PR0&bg_color=1e1e2e&color=cdd6f4&line=89b4fa&point=cba6f7&area=true&area_color=313244&hide_border=true&custom_title=Contribution%20timeline" alt="GitHub contribution activity graph" />
+<a href="https://github.com/That-PR0?tab=overview">
+<img src="https://img.shields.io/badge/VIEW%20FULL%20GITHUB%20ACTIVITY-313244?style=for-the-badge&logo=github&logoColor=cdd6f4" alt="View full GitHub activity" />
+</a>
 
 </div>
 
