@@ -2,9 +2,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:181825,45:313244,75:45475a,100:1e1e2e&text=That-PR0&fontColor=cdd6f4&fontSize=58&fontAlignY=38&desc=DEVELOPER%20%20%E2%80%A2%20%20BUILDER%20%20%E2%80%A2%20%20LIFELONG%20LEARNER&descColor=a6adc8&descSize=13&descAlignY=61&animation=fadeIn" />
 
-<a href="https://github.com/That-PR0?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-1e1e2e?style=for-the-badge&logo=github&logoColor=cba6f7&labelColor=313244" alt="Projects" /></a>&nbsp;&nbsp;
-<a href="https://github.com/That-PR0?tab=followers"><img src="https://img.shields.io/github/followers/That-PR0?style=for-the-badge&label=FOLLOWERS&labelColor=313244&color=1e1e2e&logo=github&logoColor=cba6f7" alt="GitHub followers" /></a>&nbsp;&nbsp;
-<a href="https://github.com/That-PR0"><img src="https://img.shields.io/badge/PROFILE%20VIEWS-114-1e1e2e?style=for-the-badge&labelColor=313244&logo=eye&logoColor=cba6f7" alt="Profile views" /></a>
+<a href="https://github.com/That-PR0?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-313244?style=for-the-badge&labelColor=181825&logo=github&logoColor=cba6f7" alt="Projects" /></a>&nbsp;&nbsp;
+<a href="https://github.com/That-PR0?tab=followers"><img src="https://img.shields.io/github/followers/That-PR0?style=for-the-badge&label=FOLLOWERS&labelColor=181825&color=313244&logo=github&logoColor=cba6f7" alt="GitHub followers" /></a>&nbsp;&nbsp;
+<a href="https://github.com/That-PR0"><img src="https://img.shields.io/badge/PROFILE%20VIEWS-114-313244?style=for-the-badge&labelColor=181825&logo=eye&logoColor=cba6f7" alt="Profile views" /></a>
 
 </div>
 
