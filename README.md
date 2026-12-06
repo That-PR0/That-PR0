@@ -10,9 +10,9 @@
 
 <br/>
 
-<table>
+<table width="100%" border="2" bordercolor="#cba6f7" cellpadding="12">
 <tr>
-<td width="62%" valign="middle">
+<td width="62%" valign="middle" style="border-right:2px solid #cba6f7;">
 
 ## <img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/section-about.svg" width="430" alt="01 About me" />
 
@@ -20,9 +20,7 @@
 
 I enjoy exploring technology, experimenting with code, and turning ideas into useful projects. I'm always learning, building, and looking for something interesting to create.
 
-<img src="https://img.shields.io/badge/INTERESTS-Development-313244?style=flat-square&labelColor=45475a&color=cba6f7" />
-<img src="https://img.shields.io/badge/-Gaming-313244?style=flat-square&labelColor=45475a&color=89b4fa" />
-<img src="https://img.shields.io/badge/-Technology-313244?style=flat-square&labelColor=45475a&color=94e2d5" />
+<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/interests.svg" width="100%" alt="Interests: Development, Gaming, Technology" />
 
 </td>
 <td width="38%" align="center" valign="middle">
