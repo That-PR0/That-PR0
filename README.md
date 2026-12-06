@@ -20,7 +20,7 @@
 
 ---
 
-## <img src="https://em-content.zobj.net/source/microsoft-teams/363/purple-heart_1f49c.png" width="24" /> About me
+## 💜 About me
 
 ```yaml
 username: That-PR0
@@ -38,7 +38,7 @@ theme: Catppuccin Mocha 💜
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python, lua,git,github,vscode,robloxstudio&theme=dark&perline=5" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,lua,git,github,vscode,robloxstudio&theme=dark&perline=5" alt="Tech stack icons" />
 
 </div>
 
@@ -47,10 +47,10 @@ theme: Catppuccin Mocha 💜
 <div align="center">
 
 <a href="https://github.com/That-PR0">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=That-PR0&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&icon_color=f5c2e7&text_color=cdd6f4&ring_color=cba6f7&custom_title=That-PR0%27s%20GitHub%20Stats" alt="GitHub stats" />
+  <img src="https://img.shields.io/github?label=Public%20Repositories&logo=github&style=for-the-badge&color=cba6f7&labelColor=1e1e2e" alt="GitHub repositories" />
 </a>
-<a href="https://github.com/That-PR0">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=That-PR0&layout=compact&langs_count=8&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4" alt="Top languages" />
+<a href="https://github.com/That-PR0?tab=stars">
+  <img src="https://img.shields.io/github/stars/That-PR0?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=f5c2e7&labelColor=1e1e2e&logo=github" alt="GitHub stars" />
 </a>
 
 <br/><br/>
@@ -59,15 +59,9 @@ theme: Catppuccin Mocha 💜
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=That-PR0&bg_color=1e1e2e&color=cdd6f4&line=cba6f7&point=f5c2e7&area=true&hide_border=true" alt="Contribution activity graph" />
-
-</div>
-
-## 🏆 GitHub trophies
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=That-PR0&theme=discord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+<a href="https://github.com/That-PR0?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore- repositories-cba6f7?style=for-the-badge&labelColor=1e1e2e" alt="Explore repositories" />
+</a>
 
 </div>
 
