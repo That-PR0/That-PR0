@@ -73,7 +73,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 <td width="100%" valign="top">
 
 <a href="https://github.com/That-PR0/Sklauncher-Offline-Account-Creator">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=That-PR0&repo=Sklauncher-Offline-Account-Creator&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=45475a" width="100%" alt="Sklauncher Offline Account Creator repository card" />
+<img src="https://raw.githubusercontent.com/That-PR0/That-PR0/main/assets/project-sklauncher.svg" width="100%" alt="Sklauncher Offline Account Creator project card" />
 </a>
 
 **Sklauncher Offline Account Creator**
