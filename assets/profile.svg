@@ -1,76 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1120" viewBox="0 0 900 1120" role="img" aria-labelledby="title desc">
-<title id="title">That-PR0 developer profile</title>
-<desc id="desc">A Windows PowerShell inspired developer profile with a Catppuccin Mocha background, skills, interests and GitHub links.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1050" viewBox="0 0 900 1050" role="img" aria-labelledby="title desc">
+<title id="title">That-PR0 — developer profile</title>
+<desc id="desc">A unified Catppuccin Mocha themed profile featuring development skills, interests, and animated decorative elements.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181825"/><stop offset=".55" stop-color="#1e1e2e"/><stop offset="1" stop-color="#242438"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#cba6f7"/><stop offset="1" stop-color="#f5c2e7"/></linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#313244"/><stop offset="1" stop-color="#292a3c"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <style>
-    text{font-family:Segoe UI,Arial,sans-serif}
-    .mono{font-family:Consolas,'Courier New',monospace}
-    .muted{fill:#a6adc8}.main{fill:#cdd6f4}.lav{fill:#cba6f7}.pink{fill:#f5c2e7}
-    .panel{fill:url(#panel);stroke:#45475a;stroke-width:1.3}
-    .tag{fill:#45475a;stroke:#585b70;stroke-width:.7}
-    .line{stroke:#585b70;stroke-width:1}
-    .pulse{animation:pulse 2.8s ease-in-out infinite}
-    .blink{animation:blink 1.05s steps(2,start) infinite}
-    .float{animation:float 4s ease-in-out infinite}
-    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-    @keyframes blink{to{opacity:0}}
-    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-  </style>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181825"/><stop offset=".55" stop-color="#1e1e2e"/><stop offset="1" stop-color="#242438"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#cba6f7"/><stop offset="1" stop-color="#f5c2e7"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#313244"/><stop offset="1" stop-color="#292a3c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+  text{font-family:Segoe UI,Arial,sans-serif}.main{fill:#cdd6f4}.muted{fill:#a6adc8}.lav{fill:#cba6f7}.pink{fill:#f5c2e7}
+  .panel{fill:url(#panel);stroke:#45475a;stroke-width:1.4}.chip{fill:#45475a;stroke:#585b70;stroke-width:1}
+  .float{animation:float 5s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}
+  .orbit{transform-origin:755px 190px;animation:spin 18s linear infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+ </style>
 </defs>
-<rect width="900" height="1120" rx="22" fill="url(#bg)"/>
-<circle cx="760" cy="120" r="155" fill="#cba6f7" opacity=".055"/><circle cx="120" cy="930" r="190" fill="#f5c2e7" opacity=".035"/>
-<rect x="18" y="18" width="864" height="1084" rx="18" fill="none" stroke="#45475a"/>
-<!-- Header -->
-<rect x="34" y="34" width="832" height="48" rx="10" fill="#11111b" stroke="#45475a"/>
-<circle cx="57" cy="58" r="6" fill="#f38ba8"/><circle cx="78" cy="58" r="6" fill="#f9e2af"/><circle cx="99" cy="58" r="6" fill="#a6e3a1"/>
-<text x="450" y="63" class="mono muted" font-size="15" text-anchor="middle">Windows PowerShell</text>
-<text x="842" y="63" class="muted" font-size="18" text-anchor="end">•••</text>
-<text x="68" y="151" class="mono" font-size="16" fill="#a6e3a1">PS C:\Users\That-PR0&gt;</text>
-<text x="68" y="218" font-size="58" font-weight="750" class="main">That-PR0</text>
-<rect x="68" y="237" width="360" height="3" rx="2" fill="url(#accent)"/>
-<text x="68" y="277" font-size="21" class="lav">developer <tspan class="muted">//</tspan> gamer <tspan class="muted">//</tspan> tech enthusiast</text>
-<text x="68" y="313" font-size="16" class="muted">Learning, building &amp; experimenting with code.</text>
-<text x="68" y="357" class="mono" font-size="15" fill="#a6e3a1">$ </text><text x="88" y="357" class="mono main" font-size="15">Get-Content .\README.md</text><rect x="304" y="342" width="9" height="19" rx="1" fill="#cba6f7" class="blink"/>
-<g class="float"><rect x="690" y="137" width="120" height="120" rx="28" fill="#313244" stroke="#cba6f7" stroke-width="2"/><text x="750" y="210" text-anchor="middle" font-size="56" fill="#cba6f7" font-weight="700">P</text><circle cx="808" cy="145" r="7" fill="#a6e3a1" filter="url(#glow)"/></g>
-<!-- About -->
-<rect x="48" y="397" width="804" height="145" rx="15" class="panel"/>
-<text x="76" y="435" class="mono lav" font-size="17">01 / ABOUT</text>
-<text x="76" y="474" class="main" font-size="23" font-weight="650">Always curious. Always creating.</text>
-<text x="76" y="507" class="muted" font-size="16">Exploring development, gaming, and technology one project at a time.</text>
-<rect x="650" y="420" width="170" height="34" rx="17" fill="#45475a"/><circle cx="670" cy="437" r="5" fill="#a6e3a1"/><text x="686" y="442" class="main mono" font-size="12">STATUS: LEARNING</text>
-<!-- Toolbox -->
-<text x="58" y="596" class="mono lav" font-size="17">02 / TOOLBOX</text>
-<text x="842" y="596" class="muted" font-size="13" text-anchor="end">LANGUAGES • TOOLS • PLATFORMS</text>
-<g>
-<rect x="48" y="617" width="804" height="142" rx="15" class="panel"/>
-<g font-size="16" font-weight="650" text-anchor="middle">
-<rect x="70" y="641" width="130" height="43" rx="9" class="tag"/><text x="135" y="668" fill="#f38ba8">HTML5</text>
-<rect x="214" y="641" width="130" height="43" rx="9" class="tag"/><text x="279" y="668" fill="#89b4fa">CSS3</text>
-<rect x="358" y="641" width="130" height="43" rx="9" class="tag"/><text x="423" y="668" fill="#f9e2af">JavaScript</text>
-<rect x="502" y="641" width="130" height="43" rx="9" class="tag"/><text x="567" y="668" fill="#a6e3a1">Python</text>
-<rect x="646" y="641" width="180" height="43" rx="9" class="tag"/><text x="736" y="668" fill="#89dceb">Lua</text>
-<rect x="142" y="700" width="170" height="38" rx="9" class="tag"/><text x="227" y="725" class="main">Git &amp; GitHub</text>
-<rect x="365" y="700" width="170" height="38" rx="9" class="tag"/><text x="450" y="725" class="main">VS Code</text>
-<rect x="588" y="700" width="170" height="38" rx="9" class="tag"/><text x="673" y="725" class="main">Roblox Studio</text>
-</g></g>
-<!-- Focus -->
-<text x="58" y="814" class="mono lav" font-size="17">03 / CURRENT INTERESTS</text>
-<g>
-<rect x="48" y="835" width="250" height="116" rx="14" class="panel"/>
-<text x="76" y="876" font-size="27">⌘</text><text x="76" y="910" class="main" font-size="18" font-weight="650">Development</text><text x="76" y="933" class="muted" font-size="13">Building things with code</text>
-<rect x="325" y="835" width="250" height="116" rx="14" class="panel"/>
-<text x="353" y="876" font-size="27">◈</text><text x="353" y="910" class="main" font-size="18" font-weight="650">Gaming</text><text x="353" y="933" class="muted" font-size="13">Playing &amp; creating experiences</text>
-<rect x="602" y="835" width="250" height="116" rx="14" class="panel"/>
-<text x="630" y="876" font-size="27">⌁</text><text x="630" y="910" class="main" font-size="18" font-weight="650">Technology</text><text x="630" y="933" class="muted" font-size="13">Exploring what's next</text>
+<rect width="900" height="1050" rx="24" fill="url(#bg)"/>
+<circle cx="760" cy="160" r="175" fill="#cba6f7" opacity=".055"/><circle cx="120" cy="870" r="180" fill="#f5c2e7" opacity=".035"/>
+<rect x="18" y="18" width="864" height="1014" rx="18" fill="none" stroke="#45475a"/>
+<!-- Hero -->
+<text x="62" y="86" class="lav" font-size="15" letter-spacing="3" font-weight="700">HELLO, WORLD</text>
+<text x="60" y="166" class="main" font-size="62" font-weight="750">That-PR0</text>
+<rect x="62" y="188" width="330" height="4" rx="2" fill="url(#accent)"/>
+<text x="62" y="231" class="pink" font-size="22">Developer <tspan class="muted">·</tspan> Gamer <tspan class="muted">·</tspan> Tech enthusiast</text>
+<text x="62" y="269" class="muted" font-size="17">Learning, building &amp; experimenting.</text>
+<g class="float">
+ <circle cx="755" cy="185" r="76" fill="#313244" stroke="#cba6f7" stroke-width="2"/>
+ <circle cx="755" cy="185" r="60" fill="none" stroke="#585b70" stroke-width="1.5" stroke-dasharray="4 8"/>
+ <text x="755" y="207" text-anchor="middle" font-size="58" font-weight="750" class="lav">P</text>
 </g>
-<!-- Footer -->
-<rect x="48" y="978" width="804" height="91" rx="14" fill="#181825" stroke="#45475a"/>
-<text x="76" y="1015" class="mono" font-size="15" fill="#a6e3a1">PS C:\Users\That-PR0&gt;</text><text x="293" y="1015" class="mono main" font-size="15">Write-Host "Keep building."</text>
-<text x="76" y="1047" class="muted" font-size="14">Keep building. Keep learning.</text>
-<text x="824" y="1047" class="mono lav" font-size="13" text-anchor="end">GITHUB.COM/THAT-PR0</text>
-<path d="M48 1082H852" stroke="url(#accent)" stroke-width="2" class="pulse"/>
+<g class="orbit"><circle cx="755" cy="109" r="7" fill="#f5c2e7" filter="url(#glow)"/></g>
+<g class="pulse"><circle cx="824" cy="240" r="5" fill="#a6e3a1"/></g>
+<!-- About -->
+<rect x="48" y="320" width="804" height="132" rx="16" class="panel"/>
+<text x="78" y="359" class="lav" font-size="15" font-weight="700" letter-spacing="2">01  /  ABOUT</text>
+<text x="78" y="399" class="main" font-size="24" font-weight="650">Always curious. Always creating.</text>
+<text x="78" y="428" class="muted" font-size="16">Exploring development, gaming, and technology one project at a time.</text>
+<!-- Toolbox -->
+<text x="58" y="510" class="lav" font-size="15" font-weight="700" letter-spacing="2">02  /  TOOLBOX</text>
+<text x="842" y="510" class="muted" font-size="12" text-anchor="end">LANGUAGES · TOOLS · PLATFORMS</text>
+<rect x="48" y="530" width="804" height="142" rx="16" class="panel"/>
+<g font-size="16" font-weight="650" text-anchor="middle">
+ <rect x="70" y="553" width="130" height="43" rx="10" class="chip"/><text x="135" y="580" fill="#f38ba8">HTML5</text>
+ <rect x="214" y="553" width="130" height="43" rx="10" class="chip"/><text x="279" y="580" fill="#89b4fa">CSS3</text>
+ <rect x="358" y="553" width="130" height="43" rx="10" class="chip"/><text x="423" y="580" fill="#f9e2af">JavaScript</text>
+ <rect x="502" y="553" width="130" height="43" rx="10" class="chip"/><text x="567" y="580" fill="#a6e3a1">Python</text>
+ <rect x="646" y="553" width="180" height="43" rx="10" class="chip"/><text x="736" y="580" fill="#89dceb">Lua</text>
+ <rect x="142" y="612" width="170" height="38" rx="9" class="chip"/><text x="227" y="637" class="main">Git &amp; GitHub</text>
+ <rect x="365" y="612" width="170" height="38" rx="9" class="chip"/><text x="450" y="637" class="main">VS Code</text>
+ <rect x="588" y="612" width="170" height="38" rx="9" class="chip"/><text x="673" y="637" class="main">Roblox Studio</text>
+</g>
+<!-- Interests -->
+<text x="58" y="731" class="lav" font-size="15" font-weight="700" letter-spacing="2">03  /  INTERESTS</text>
+<g>
+ <rect x="48" y="751" width="250" height="126" rx="15" class="panel"/>
+ <text x="76" y="793" font-size="27" fill="#cba6f7">✦</text><text x="76" y="827" class="main" font-size="19" font-weight="650">Development</text><text x="76" y="852" class="muted" font-size="13">Building things with code</text>
+ <rect x="325" y="751" width="250" height="126" rx="15" class="panel"/>
+ <text x="353" y="793" font-size="27" fill="#f5c2e7">◇</text><text x="353" y="827" class="main" font-size="19" font-weight="650">Gaming</text><text x="353" y="852" class="muted" font-size="13">Playing &amp; creating experiences</text>
+ <rect x="602" y="751" width="250" height="126" rx="15" class="panel"/>
+ <text x="630" y="793" font-size="27" fill="#89dceb">⌁</text><text x="630" y="827" class="main" font-size="19" font-weight="650">Technology</text><text x="630" y="852" class="muted" font-size="13">Exploring what's next</text>
+</g>
+<!-- closing -->
+<text x="450" y="940" text-anchor="middle" class="pink" font-size="21" font-weight="600">Keep building. Keep learning.</text>
+<text x="450" y="974" text-anchor="middle" class="muted" font-size="13" letter-spacing="2">THANKS FOR VISITING ✦</text>
+<path d="M48 1000H852" stroke="url(#accent)" stroke-width="2" class="pulse"/>
 </svg>
