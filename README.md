@@ -46,22 +46,16 @@ theme: Catppuccin Mocha 💜
 
 <div align="center">
 
-<a href="https://github.com/That-PR0">
-  <img src="https://img.shields.io/github?label=Public%20Repositories&logo=github&style=for-the-badge&color=cba6f7&labelColor=1e1e2e" alt="GitHub repositories" />
-</a>
 <a href="https://github.com/That-PR0?tab=stars">
   <img src="https://img.shields.io/github/stars/That-PR0?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=f5c2e7&labelColor=1e1e2e&logo=github" alt="GitHub stars" />
+</a>
+<a href="https://github.com/That-PR0?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Browse-cba6f7?style=for-the-badge&labelColor=1e1e2e&logo=github" alt="Browse repositories" />
 </a>
 
 <br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=That-PR0&hide_border=true&background=1e1e2e&ring=cba6f7&fire=f38ba8&currStreakLabel=cba6f7&sideLabels=cdd6f4&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=9399b2" alt="GitHub streak" />
-
-<br/><br/>
-
-<a href="https://github.com/That-PR0?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore- repositories-cba6f7?style=for-the-badge&labelColor=1e1e2e" alt="Explore repositories" />
-</a>
 
 </div>
 
