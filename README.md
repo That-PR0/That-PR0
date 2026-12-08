@@ -68,7 +68,7 @@ I enjoy exploring technology, experimenting with code, and turning ideas into us
 
 ### <img src="https://img.shields.io/badge/THANKS%20FOR%20VISITING-313244?style=for-the-badge&labelColor=1e1e2e&color=cba6f7" />
 
-*Keep creating. Keep exploring.*
+_Keep creating. Keep exploring._
 
 <a href="https://github.com/That-PR0"><img src="https://img.shields.io/badge/LET'S%20CONNECT-45475a?style=for-the-badge&logo=github&logoColor=cdd6f4" /></a>
 
